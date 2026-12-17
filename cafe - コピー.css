@@ -1,0 +1,78 @@
+body {
+    background-color: #f8f5f0;
+    margin: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.navbar {
+    background-color: #594a42;
+    color: #fff;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px;
+}
+.navbar .logo{
+    font-size: large;
+    font-weight: bold;
+    margin-right: auto;
+}
+.navbar nav{
+    margin-left: auto;
+}
+.navbar nav ul{
+    list-style-type: none;
+    margin: 20px 0;
+    padding: 0;
+    display: flex;
+    gap: 24px;
+}
+.navbar nav ul li a,
+.navbar nav ul li a:link,
+.navbar nav ul li a:visited{
+    display: block;
+    color: #fff;
+    text-decoration: none;
+}
+.navbar nav ul li a:hover{
+    color: #00c3ff;
+}
+main{
+    flex: 1;
+}
+.card-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+.cat-card{
+    background-color: #fff;
+    width: 240px;
+    padding: 24px;
+    box-sizing: border-box;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.cat-card img{
+    width: 180px;
+}
+.cat-card a{
+    display: inline-block;
+    background-color: #594a42;
+    color: #fff;
+    border-radius: 8px;
+    padding: 10px 20px;
+    text-decoration: none; 
+}
+.cat-card a:hover{
+    background-color: #582103;}
+footer{
+    background-color: #594a42;
+    color: #fff;
+    padding: 16px;
+}
